@@ -1,3 +1,14 @@
 <template>
-    <h1 class="bg faq">Lorem ipsum dolor sit amet magna nostrud dolor. Aliqua incididunt lorem mollit labore exercitation esse velit fugiat ipsum dolore incididunt. Enim exercitation duis in deserunt sed dolore in ut. In ea reprehenderit non deserunt aliqua labore commodo pariatur id anim sunt. Velit adipiscing nulla exercitation fugiat nisi aliqua.</h1>    
+    <section class="bg faq">
+        <h1>Что такое REAND_X?</h1>
+        <h2>
+            Это сайт для генерации случайных координат в выбранном радиусе.
+            На главной странице выберите центр на карте и задайте радиус от 1 до 100 км.
+            Затем сайт покажет случайную точку внутри этого круга.
+        </h2>
+        <h2>
+            Координаты можно скопировать или сгенерировать новую точку.
+            Генератор учитывает выбранный радиус, но не границы городов, стран или суши.
+        </h2>
+    </section>
 </template>
