@@ -80,6 +80,14 @@ npm run build
 npm run preview
 ```
 
+Публикация на GitHub Pages:
+
+```sh
+npm run deploy
+```
+
+Скрипт собирает приложение, создаёт `dist/404.html` для маршрутов Vue Router и публикует `dist/` в ветку `gh-pages`.
+
 ---
 
 ## Структура проекта
@@ -87,6 +95,7 @@ npm run preview
 ```text
 REAND_X/
 ├── public/                 # Статические файлы
+├── scripts/                # Вспомогательные скрипты
 ├── src/
 │   ├── assets/             # Стили и ресурсы
 │   ├── components/         # Vue-компоненты
