@@ -108,3 +108,6 @@ REAND_X/
 ├── package.json
 └── vite.config.js
 ```
+<p align="center">
+  <sub>© 2026 kievsky332<br> Сделано с  ❤️ </sub>
+</p>
