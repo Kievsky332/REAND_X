@@ -1,5 +1,9 @@
 # REAND_X
 
+<p align="right">
+  <b>🇷🇺 RU</b> | <a href="README_en.md">🇺🇸 EN</a>
+</p>
+
 ![Static Badge](https://img.shields.io/badge/Kievsky332-REAND_X-pink)
 ![GitHub top language](https://img.shields.io/github/languages/top/Kievsky332/REAND_X)
 ![GitHub license](https://img.shields.io/github/license/Kievsky332/REAND_X)
